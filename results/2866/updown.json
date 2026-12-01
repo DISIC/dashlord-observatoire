@@ -1,0 +1,1 @@
+{"uptime":100,"apdex":0.995,"timings":{"redirect":0,"namelookup":77,"connection":152,"handshake":163,"response":167,"total":560},"requests":{"samples":2213,"failures":1,"satisfied":2196,"tolerated":13,"by_response_time":{"under125":1050,"under250":1724,"under500":2196,"under1000":2207,"under2000":2209,"under4000":2210,"under8000":2212,"under16000":2212,"under32000":2212}}}
